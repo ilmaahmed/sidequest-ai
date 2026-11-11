@@ -738,7 +738,8 @@ with gr.Blocks(title="SideQuest") as demo:
 
 
 demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860)),
     allowed_paths=[str(IMAGES_DIR)],
-    css=CSS,
-    share=True
+    css=CSS
 )
