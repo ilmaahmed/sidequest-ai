@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "name": "Cafe and bookstore",
+    "free_time": 1.5,
+    "budget": 30,
+    "transportation": "Driving",
+    "categories": ["cafe", "bookstore"],
+    "expected_stops": 2
+  },
+  {
+    "id": 2,
+    "name": "Shopping and coffee",
+    "free_time": 3,
+    "budget": 50,
+    "transportation": "Driving",
+    "categories": ["shopping", "cafe"],
+    "expected_stops": 2
+  },
+  {
+    "id": 3,
+    "name": "Free nature outing",
+    "free_time": 2,
+    "budget": 0,
+    "transportation": "Walking",
+    "categories": ["nature", "nature", "nature"],
+    "expected_stops": 3
+  },
+  {
+    "id": 4,
+    "name": "Craft and bookstore",
+    "free_time": 4,
+    "budget": 40,
+    "transportation": "Driving",
+    "categories": ["craft", "bookstore"],
+    "expected_stops": 2
+  },
+  {
+    "id": 5,
+    "name": "Museum afternoon",
+    "free_time": 3,
+    "budget": 25,
+    "transportation": "Public Transit",
+    "categories": ["museum", "cafe"],
+    "expected_stops": 2
+  },
+  {
+    "id": 6,
+    "name": "Short coffee break",
+    "free_time": 0.5,
+    "budget": 10,
+    "transportation": "Walking",
+    "categories": ["cafe", "nature"],
+    "expected_stops": 2
+  },
+  {
+    "id": 7,
+    "name": "Food and shopping",
+    "free_time": 5,
+    "budget": 75,
+    "transportation": "Driving",
+    "categories": ["food", "shopping"],
+    "expected_stops": 2
+  },
+  {
+    "id": 8,
+    "name": "Multiple interests",
+    "free_time": 6,
+    "budget": 60,
+    "transportation": "Driving",
+    "categories": ["cafe", "bookstore", "craft", "nature"],
+    "expected_stops": 3
+  },
+  {
+    "id": 9,
+    "name": "Edge case: no places",
+    "free_time": 2,
+    "budget": 20,
+    "transportation": "Driving",
+    "categories": [],
+    "expected_stops": 0
+  },
+  {
+    "id": 10,
+    "name": "Edge case: zero budget",
+    "free_time": 2,
+    "budget": 0,
+    "transportation": "Walking",
+    "categories": ["cafe", "bookstore"],
+    "expected_stops": 2
+  }
+]
