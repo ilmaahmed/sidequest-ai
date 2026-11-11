@@ -83,12 +83,11 @@ def identify_interests(interests):
 def search_google_places(query, page_size=4):
     """Search Google Places for one category."""
 
-import os
-api_key = os.getenv("GOOGLE_MAPS_API_KEY")
+    import os
+    api_key = os.getenv("GOOGLE_MAPS_API_KEY")
 
     if not api_key:
         raise RuntimeError("Google Places API key is missing.")
-
     if not reserve_request():
         raise RuntimeError(
             "SideQuest has reached its daily search limit. "
